@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hosting Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Hosting Dashboard</h1>
+    <div class="card">
+        <button id="toggle">Show down servers only</button>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>City</th>
+                    <th>Status</th>
+                    <th>Load</th>
+                </tr>
+            </thead>
+            <tbody id="rows"></tbody>
+        </table>
+        <p id="count"></p>
+    </div>
+    <div class="card">
+        <h2>Client</h2>
+        <p id="name"></p>
+        <p id="domain"></p>
+        <p id="phone"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,44 @@
+body {
+    font-family: system-ui, sans-serif;
+    max-width: 640px;
+    margin: 30px auto;
+    padding: 0 16px;
+    background: #f4f6f8;
+    color: #222;
+}
+
+.card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    text-align: left;
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
+
+.up {
+    color: #157f3b;
+    font-weight: bold;
+}
+
+.down {
+    color: #c62828;
+    font-weight: bold;
+}
+
+button {
+    padding: 8px 14px;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
